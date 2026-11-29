@@ -10,3 +10,10 @@ normal = { family = "Iosevka Nerd Font Mono", style = "Regular" }
 # size = 20
 size = 11
 
+[keyboard]
+bindings = [
+  { key = "Home", chars = "\u001bOH", mode = "AppCursor" },
+  { key = "Home", chars = "\u001b[H",  mode = "~AppCursor" },
+  { key = "End",  chars = "\u001bOF", mode = "AppCursor" },
+  { key = "End",  chars = "\u001b[F",  mode = "~AppCursor" },
+]

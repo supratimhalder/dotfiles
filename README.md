@@ -11,6 +11,7 @@
 ~/.config/fastfetch\
 ~/.config/gtk-3.0\
 ~/.config/i3\
+/usr/share/wallpaper/wall.jpg\
 /etc/lightdm/display-setup.sh\
 /etc/lightdm/lightdm.conf\
 /etc/lightdm/lightdm-gtk-greeter.conf
