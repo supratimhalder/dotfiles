@@ -8,13 +8,12 @@
 
 general {
         colors = true
-        interval = 5
-        output_format = "none"
+        interval = 1
 }
 
 order += "volume master"
 # order += "ipv6"
-# order += "wireless _first_"
+order += "wireless _first_"
 # order += "ethernet _first_"
 # order += "battery all"
 order += "disk /"
@@ -23,8 +22,8 @@ order += "memory"
 order += "tztime local"
 
 wireless _first_ {
-        format_up = "W: (%quality at %essid) %ip"
-        format_down = "W: down"
+        format_up = " %ip"
+        format_down = "󰖪"
 }
 
 ethernet _first_ {
@@ -37,7 +36,7 @@ battery all {
 }
 
 disk "/" {
-        format = "%avail"
+        format = "%used"
 }
 
 load {
@@ -52,11 +51,11 @@ memory {
 }
 
 tztime local {
-        format = "%d/%m/%Y %H:%M:%S"
+        format = "%H%M %d-%m"
 }
 
 volume master {
-    format = "vol %volume"
-    format_muted = "vol muted"
+    format = " %volume"
+    format_muted = ""
     device = "default"
 }

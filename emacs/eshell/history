@@ -1,0 +1,10 @@
+ls
+fastfetch
+clear
+clear
+ls
+cd Documents
+exit
+exit
+ls
+emacs sample.txt    

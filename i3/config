@@ -1,24 +1,24 @@
 # i3 config
 
-default_border pixel 2
-default_floating_border pixel 2
-for_window [class=".*"] border pixel 2
+default_border pixel 0
+default_floating_border pixel 0
+for_window [class=".*"] border pixel 1
 
 set $mod Mod4
 
-font pango:monospace 11
+font pango:Iosevka Nerd Font Propo 11
 
 floating_modifier $mod
 tiling_drag modifier titlebar
 
 # Programs
 bindsym $mod+Return exec alacritty
-bindsym $mod+e exec pcmanfm
+bindsym $mod+e exec emacsclient -c -a ""
 bindsym $mod+b exec librewolf
 bindsym $mod+d exec --no-startup-id dmenu_run
 
 # Close window
-bindsym $mod+Shift+q kill
+bindsym $mod+q kill
 
 # Focus (vim keys and arrows)
 bindsym $mod+h focus left
@@ -124,24 +124,17 @@ exec_always --no-startup-id xrandr --output HDMI-2 --mode 1920x1080 --rate 120
 
 # Bar
 bar {
-    separator_symbol " | "
+    separator_symbol " "
     status_command i3status
     position top
     height 22
     workspace_min_width 22
     tray_output none
-    font pango:monospace 10
+    font pango:Iosevka Nerd Font Propo 10
 }
 
-# Assign workspaces at login
-assign [class="librewolf"] number 1
-assign [class="Alacritty"] number 2
-
-# Launch at login
-exec --no-startup-id librewolf
-exec --no-startup-id alacritty
+# Autostart
 exec_always --no-startup-id picom -b
-exec --no-startup-id /usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1
 exec_always --no-startup-id feh --bg-fill /usr/share/backgrounds/wallpaper.jpg
 
 # Prevent sleep

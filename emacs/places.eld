@@ -1,0 +1,2 @@
+;;; -*- coding: utf-8; mode: lisp-data -*-
+(("/mnt/usb/vault2/discord_backup_codes_sudo_v2.txt" . 3) ("/mnt/usb/vault2/passwords.csv" . 13737) ("/home/gridmaster/.config/i3status/config" . 1014) ("/home/gridmaster/sample.txt" . 6) ("/home/gridmaster/.config/i3/config" . 108) ("/home/gridmaster/.config/emacs/init.el" . 279) ("/home/gridmaster/.config/mimeapps.list" . 4494))
