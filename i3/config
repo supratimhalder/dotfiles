@@ -135,7 +135,7 @@ bar {
 
 # Autostart
 exec_always --no-startup-id picom -b
-exec_always --no-startup-id feh --bg-fill /usr/share/backgrounds/wallpaper.jpg
+exec_always --no-startup-id xwallpaper --zoom /usr/share/backgrounds/wallpaper.jpg
 
 # Prevent sleep
 exec_always --no-startup-id xset s off
